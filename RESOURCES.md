@@ -10,18 +10,27 @@ One job each, so I don't end up using everything at once.
 
 **Only one review schedule:** Ganit Path decides what to review. Mathua is for new and weak topics.
 
-## What to learn from at each stage
+## Mathua learning map
 
-| Stage | Learn from | Cost |
+| When | Domains | Why I need them |
 | --- | --- | --- |
-| Now: Arithmetic, Fractions, Pre-Algebra, Algebra | Khan Academy: [Arithmetic](https://www.khanacademy.org/math/arithmetic), [Pre-algebra](https://www.khanacademy.org/math/pre-algebra), [Algebra 1](https://www.khanacademy.org/math/algebra) | Free |
-| Alongside: vectors, matrices | 3Blue1Brown: [Essence of linear algebra](https://www.3blue1brown.com/topics/linear-algebra) | Free |
-| After Algebra: Statistics, Calculus I | Khan Academy: [Statistics and probability](https://www.khanacademy.org/math/statistics-probability), [Calculus 1](https://www.khanacademy.org/math/calculus-1) | Free |
-| Last: gradients, ML, probability | Khan Academy: [Multivariable calculus](https://www.khanacademy.org/math/multivariable-calculus), then the book [Mathematics for Machine Learning](https://mml-book.com) | Free (the authors offer a PDF) |
+| **Now** | Arithmetic, Fractions, Pre-Algebra, Algebra | The base for everything else |
+| **Alongside** (open from the Domains page) | Linear Algebra: vectors first, then matrices | How AI models store and process data |
+| **After Algebra** | Statistics, Calculus I | Handling data, and how models learn |
+| **Last** | Calculus III (gradients only), Machine Learning, Probability Theory (entropy and KL divergence only) | Putting it all together |
 
-Leave the book until the end. It is too hard before algebra and calculus are comfortable.
+## What to use at each stage
 
-Khan Academy also teaches in Marathi and Hindi, though the advanced courses may only be in English.
+| Stage | Learn from | Open source? |
+| --- | --- | --- |
+| **Now:** Arithmetic, Fractions, Pre-Algebra, Algebra | Khan Academy: [Arithmetic](https://www.khanacademy.org/math/arithmetic), [Pre-algebra](https://www.khanacademy.org/math/pre-algebra), [Algebra 1](https://www.khanacademy.org/math/algebra) | No, but free |
+| **Alongside:** vectors, matrices | 3Blue1Brown: [Essence of linear algebra](https://www.3blue1brown.com/topics/linear-algebra), to see what it all means | No, but free |
+| **After Algebra:** Statistics, Calculus I | Khan Academy: [Statistics and probability](https://www.khanacademy.org/math/statistics-probability), [Calculus 1](https://www.khanacademy.org/math/calculus-1) | No, but free |
+| **Last:** gradients, ML, probability | Khan Academy: [Multivariable calculus](https://www.khanacademy.org/math/multivariable-calculus), then the book [Mathematics for Machine Learning](https://mml-book.com) | No, but the authors offer a free PDF |
+
+**Khan Academy is the best free fit right now,** especially from Arithmetic to Algebra. It explains a topic with a video, then gives practice, which Mathua's test doesn't. Its [courses and practice are free](https://blog.khanacademy.org/free-back-to-school-resources-for-families-and-homeschoolers/), and it also teaches in Marathi and Hindi, though the advanced courses may only be in English.
+
+Leave the book until the end. It's too hard before algebra and calculus are comfortable.
 
 ## Open source or openly licensed
 

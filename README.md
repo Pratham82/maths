@@ -4,9 +4,18 @@ My maths learning map, from fractions to the maths behind machine learning. Part
 
 I practise mainly in [Ganit Path](https://ganit-path-steel.vercel.app), my own maths app, and [Mathua](https://mathua.com). Maths gets 20 to 30 minutes a day.
 
-## Progress
+## Learning map
 
-The [learning map](LEARNING-MAP.md) lists the exact topics to open in each app.
+| When | Domains | Learn from (all free) |
+| --- | --- | --- |
+| **Now** | Arithmetic, Fractions, Pre-Algebra, Algebra | Khan Academy |
+| **Alongside** | Linear Algebra: vectors, then matrices | 3Blue1Brown |
+| **After Algebra** | Statistics, Calculus I | Khan Academy |
+| **Last** | Calculus III (gradients only), Machine Learning, Probability Theory (entropy and KL divergence only) | Khan Academy, then *Mathematics for Machine Learning* |
+
+Links and reasons are in [RESOURCES.md](RESOURCES.md). The exact topics are in [LEARNING-MAP.md](LEARNING-MAP.md).
+
+## Progress
 
 **Now**
 
