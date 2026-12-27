@@ -67,3 +67,4 @@ Say `show progress`, `harder`, `easier` or `just tell me` at any point. The ques
 - [RESOURCES.md](RESOURCES.md): what to learn from at each stage
 - `progress/`: [skill map](progress/SKILL-MAP.md), [mistakes](progress/MISTAKES.md) and the [first two weeks](progress/FIRST-TWO-WEEKS.md)
 - `Notes/`: one file per topic, in my own words. Start from the [template](Notes/_template.md).
+- `Notes/Sessions/`: questions I worked through, by topic. First one: [27 December 2026, Mathua](Notes/Sessions/2026-12-27-mathua-questions.md)
